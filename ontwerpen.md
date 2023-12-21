@@ -8,3 +8,6 @@ Wanneer je over een link hovert dan zie je hieronder een streepje verschijnen.
 ### feedforward
 
 
+### Progressive design
+
+
