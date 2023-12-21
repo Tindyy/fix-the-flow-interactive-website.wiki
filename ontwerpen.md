@@ -12,6 +12,8 @@ Wanneer je op de SDG link clickt kom je ook uit op de SDG pagina. Dus je weet da
 ![image](https://github.com/Tindyy/fix-the-flow-interactive-website/assets/124198442/7266b4f4-d935-4340-9f39-062986d34043)
 
 ### Progressive design
+wanneer je naar beneden scrollt verdwijnt de text achter de gebouwen
+![image](https://github.com/Tindyy/fix-the-flow-interactive-website/assets/124198442/e596feb6-f2e0-4e2e-99a3-f488136c73ce)
 
 
 
